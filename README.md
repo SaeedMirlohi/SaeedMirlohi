@@ -6,7 +6,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:14213D&height=250&section=header&text=Saeed%20Mirlohi&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Front-End%20Developer&descSize=23&descAlignY=55" alt="Saeed Mirlohi - Front-End Developer" />
 
 <a href="https://github.com/SaeedMirlohi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Front-End+Developer;React.js+%26+Next.js+Developer;Turning+Ideas+Into+Experiences;Clean+Code.+Creative+Design.;Always+Learning+%26+Building" alt="Animated Typing Introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Front-End+Developer;React.js+%26+Next.js+Developer;Turning+Ideas+Into+Experiences;Clean+Code.+Creative+Design.;Always+Learning+%26+Building" alt="Animated Typing Introduction" />
 </a>
 
 <br/>
