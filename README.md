@@ -3,16 +3,16 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:0EA5E9&height=250&section=header&text=Saeed%20Mirlohi&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Front-End%20Developer&descSize=23&descAlignY=55" alt="Saeed Mirlohi - Front-End Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:14213D&height=250&section=header&text=Saeed%20Mirlohi&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Front-End%20Developer&descSize=23&descAlignY=55" alt="Saeed Mirlohi - Front-End Developer" />
 
 <a href="https://github.com/SaeedMirlohi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Front-End+Developer;React.js+%26+Next.js+Developer;Turning+Ideas+Into+Experiences;Clean+Code.+Creative+Design.;Always+Learning+%26+Building" alt="Animated Typing Introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Front-End+Developer;React.js+%26+Next.js+Developer;Turning+Ideas+Into+Experiences;Clean+Code.+Creative+Design.;Always+Learning+%26+Building" alt="Animated Typing Introduction" />
 </a>
 
 <br/>
 
 ![Front-End Developer](https://img.shields.io/badge/Front--End-Developer-7C3AED?style=for-the-badge&logo=react&logoColor=white)
-![Open to Work](https://img.shields.io/badge/Open%20to-Work-0EA5E9?style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Open%20to-Work-14213D?style=for-the-badge)
 ![Profile Views](https://komarev.com/ghpvc/?username=SaeedMirlohi&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge)
 
 </div>
@@ -63,10 +63,10 @@ I enjoy transforming ideas and designs into functional digital experiences with 
 
 <br/>
 
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-14213D?style=for-the-badge&logo=framer&logoColor=white)
 ![Flexbox](https://img.shields.io/badge/Flexbox-7C3AED?style=for-the-badge)
-![CSS Grid](https://img.shields.io/badge/CSS%20Grid-0EA5E9?style=for-the-badge)
-![Responsive Design](https://img.shields.io/badge/Responsive%20Design-0891B2?style=for-the-badge)
+![CSS Grid](https://img.shields.io/badge/CSS%20Grid-14213D?style=for-the-badge)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-14213D?style=for-the-badge)
 
 ### 🛠️ Development Tools
 
@@ -76,7 +76,7 @@ I enjoy transforming ideas and designs into functional digital experiences with 
 
 ![REST API](https://img.shields.io/badge/REST%20API-0F766E?style=for-the-badge)
 ![Bruno](https://img.shields.io/badge/Bruno-BA7850?style=for-the-badge)
-![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-14213D?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 </div>
 
@@ -119,15 +119,15 @@ I enjoy transforming ideas and designs into functional digital experiences with 
 
 ## 📊 GitHub Analytics
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SaeedMirlohi&show_icons=true&theme=tokyonight&hide_border=true&title_color=A855F7&icon_color=38BDF8" alt="GitHub Statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SaeedMirlohi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=14213D&title_color=A855F7&text_color=FFFFFF&icon_color=FFFFFF" alt="GitHub Statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaeedMirlohi&layout=compact&theme=tokyonight&hide_border=true&title_color=A855F7" alt="Most Used Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaeedMirlohi&layout=compact&theme=tokyonight&hide_border=true&bg_color=14213D&title_color=A855F7&text_color=FFFFFF" alt="Most Used Languages" />
 
 <br/><br/>
 
 ## 🔥 GitHub Streak
 
-<img width="75%" src="https://streak-stats.demolab.com?user=SaeedMirlohi&theme=tokyonight&hide_border=true&ring=A855F7&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=SaeedMirlohi&theme=tokyonight&hide_border=true&background=14213D&ring=A855F7&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF" alt="GitHub Streak" />
 
 </div>
 
@@ -161,6 +161,6 @@ I enjoy transforming ideas and designs into functional digital experiences with 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Code+with+passion.;Create+with+purpose.;Thanks+for+visiting+my+profile!" alt="Animated Footer" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:0EA5E9&height=130&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:14213D&height=130&section=footer" alt="" />
 
 </div>
